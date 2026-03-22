@@ -1,0 +1,486 @@
+INSERT INTO movieticket_platform.cities (name, state, country) VALUES
+    ('Bangalore',  'Karnataka',    'India'),
+    ('Mumbai',     'Maharashtra',  'India'),
+    ('Delhi',      'Delhi',        'India'),
+    ('Chennai',    'Tamil Nadu',   'India'),
+    ('Hyderabad',  'Telangana',    'India'),
+    ('Pune',       'Maharashtra',  'India'),
+    ('Kolkata',    'West Bengal',  'India'),
+    ('Ahmedabad',  'Gujarat',      'India');
+
+
+   INSERT INTO theatres (name, partner_id, city_id, address, pincode, latitude, longitude, phone, amenities, status) VALUES
+
+   -- ── Bangalore (city_id = 1) ──────────────────────────────────────
+   ('PVR Phoenix Marketcity',     1, 1, 'Whitefield Main Road, Whitefield',        '560066',  12.9698, 77.7499, '080-49461212', 'Parking, Food Court, IMAX, 4DX',         'ACTIVE'),
+   ('INOX Garuda Mall',           1, 1, 'Magrath Road, Ashok Nagar',               '560025',  12.9716, 77.6099, '080-41500000', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('Cinepolis Orion Mall',       2, 1, 'Brigade Gateway, Rajajinagar',            '560055',  12.9914, 77.5554, '080-61234567', 'Parking, Food Court, 3D, Recliners',     'ACTIVE'),
+   ('PVR Forum Mall',             1, 1, 'Koramangala, Hosur Road',                 '560095',  12.9352, 77.6244, '080-49461213', 'Parking, Food Court, IMAX',              'ACTIVE'),
+
+   -- ── Mumbai (city_id = 2) ─────────────────────────────────────────
+   ('PVR Juhu',                   1, 2, 'Juhu Tara Road, Juhu',                    '400049',  19.1075, 72.8263, '022-49461212', 'Parking, Food Court, IMAX, Recliners',   'ACTIVE'),
+   ('INOX R-City Mall',           1, 2, 'LBS Marg, Ghatkopar West',                '400086',  19.0865, 72.9081, '022-41500000', 'Parking, Food Court, 4DX',               'ACTIVE'),
+   ('Cinepolis Andheri',          2, 2, 'Infiniti Mall, New Link Road, Andheri',   '400053',  19.1365, 72.8296, '022-61234567', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('Regal Cinema',               3, 2, 'Colaba Causeway, Colaba',                 '400001',  18.9220, 72.8347, '022-22021017', 'Historic Theatre, Classic Experience',   'ACTIVE'),
+
+   -- ── Delhi (city_id = 3) ──────────────────────────────────────────
+   ('PVR Select Citywalk',        1, 3, 'A-3, District Centre, Saket',             '110017',  28.5274, 77.2192, '011-49461212', 'Parking, Food Court, IMAX, 4DX',         'ACTIVE'),
+   ('INOX Nehru Place',           1, 3, 'Nehru Place, South Delhi',                '110019',  28.5491, 77.2518, '011-41500000', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('Cinepolis DLF Mall',         2, 3, 'DLF Mall of India, Sector 18, Noida',     '201301',  28.5673, 77.3210, '011-61234567', 'Parking, Food Court, 3D, Recliners',     'ACTIVE'),
+   ('Odeon Cineplex',             3, 3, 'Connaught Place, New Delhi',              '110001',  28.6315, 77.2167, '011-23411212', 'Parking, Classic Experience',            'ACTIVE'),
+
+   -- ── Chennai (city_id = 4) ────────────────────────────────────────
+   ('PVR VR Chennai',             1, 4, 'VR Chennai Mall, Anna Salai',             '600002',  13.0132, 80.2572, '044-49461212', 'Parking, Food Court, IMAX',              'ACTIVE'),
+   ('INOX Palazzo',               1, 4, 'Palazzo Mall, OMR, Perungudi',            '600096',  12.9601, 80.2462, '044-41500000', 'Parking, Food Court, Recliners',         'ACTIVE'),
+   ('Sathyam Cinemas',            3, 4, 'Thiru Vi Ka Road, Royapettah',            '600014',  13.0524, 80.2620, '044-42244224', 'Parking, Food Court, Dolby Atmos, IMAX', 'ACTIVE'),
+   ('Escape Cinemas',             3, 4, 'Express Avenue Mall, Royapettah',         '600014',  13.0568, 80.2656, '044-43434343', 'Parking, Food Court, 3D',                'ACTIVE'),
+
+   -- ── Hyderabad (city_id = 5) ──────────────────────────────────────
+   ('PVR Inorbit Mall',           1, 5, 'Inorbit Mall, Cyberabad, Madhapur',       '500081',  17.4399, 78.3927, '040-49461212', 'Parking, Food Court, IMAX, 4DX',         'ACTIVE'),
+   ('INOX GVK One',               1, 5, 'GVK One Mall, Banjara Hills',             '500034',  17.4156, 78.4347, '040-41500000', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('Cinepolis Manjeera',         2, 5, 'Manjeera Mall, Kukatpally',               '500072',  17.4849, 78.3941, '040-61234567', 'Parking, Food Court, Recliners',         'ACTIVE'),
+   ('Prasads Multiplex',          3, 5, 'NTR Marg, Tank Bund Road',                '500003',  17.4126, 78.4772, '040-23117777', 'Parking, Food Court, IMAX, Largest Screen','ACTIVE'),
+
+   -- ── Pune (city_id = 6) ───────────────────────────────────────────
+   ('PVR Phoenix Pune',           1, 6, 'Phoenix Marketcity, Nagar Road, Viman',   '411014',  18.5679, 73.9143, '020-49461212', 'Parking, Food Court, IMAX',              'ACTIVE'),
+   ('INOX Bund Garden',           1, 6, 'Bund Garden Road, Pune',                  '411001',  18.5314, 73.8756, '020-41500000', 'Parking, Food Court, 3D',                'ACTIVE'),
+   ('Cinepolis Amanora',          2, 6, 'Amanora Mall, Hadapsar',                  '411028',  18.5017, 73.9324, '020-61234567', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('E-Square Multiplex',         3, 6, 'University Road, Shivajinagar',           '411005',  18.5308, 73.8476, '020-25536037', 'Parking, Food Court, Recliners',         'ACTIVE'),
+
+   -- ── Kolkata (city_id = 7) ────────────────────────────────────────
+   ('PVR Acropolis Mall',         1, 7, 'Acropolis Mall, Rashbehari Connector',    '700045',  22.5197, 88.3686, '033-49461212', 'Parking, Food Court, IMAX',              'ACTIVE'),
+   ('INOX South City',            1, 7, 'South City Mall, Prince Anwar Shah Road', '700068',  22.4928, 88.3671, '033-41500000', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('Cinepolis Mani Square',      2, 7, 'Mani Square Mall, EM Bypass',             '700107',  22.5697, 88.3987, '033-61234567', 'Parking, Food Court, 3D',                'ACTIVE'),
+   ('Inox Quest Mall',            1, 7, 'Quest Mall, Park Street',                 '700071',  22.5503, 88.3519, '033-40004000', 'Parking, Food Court, Recliners, 4DX',    'ACTIVE'),
+
+   -- ── Ahmedabad (city_id = 8) ──────────────────────────────────────
+   ('PVR Himalaya Mall',          1, 8, 'Himalaya Mall, Drive In Road',            '380052',  23.0469, 72.5520, '079-49461212', 'Parking, Food Court, IMAX',              'ACTIVE'),
+   ('INOX Iscon Mega',            1, 8, 'Iscon Mega Mall, S G Highway',            '380054',  23.0225, 72.5070, '079-41500000', 'Parking, Food Court, 4DX',               'ACTIVE'),
+   ('Cinepolis AlphaOne',         2, 8, 'AlphaOne Mall, Vastrapur',                '380015',  23.0301, 72.5275, '079-61234567', 'Parking, Food Court, Dolby Atmos',       'ACTIVE'),
+   ('Wide Angle Cinemas',         3, 8, 'SG Highway, Bodakdev',                    '380054',  23.0418, 72.5050, '079-26854321', 'Parking, Food Court, Recliners',         'ACTIVE');
+
+
+
+
+   INSERT INTO screens (theatre_id, name, total_capacity, supported_formats, seat_layout) VALUES
+
+   -- ── PVR Phoenix Marketcity, Bangalore (theatre_id = 1) ───────────
+   (1, 'Screen 1 - IMAX',      250, 'IMAX, 3D',       '{"rows": 15, "cols": 18}'),
+   (1, 'Screen 2 - 4DX',       120, '4DX, 3D',        '{"rows": 10, "cols": 12}'),
+   (1, 'Screen 3 - Standard',  180, '2D, 3D',         '{"rows": 12, "cols": 15}'),
+
+   -- ── INOX Garuda Mall, Bangalore (theatre_id = 2) ─────────────────
+   (2, 'Screen 1 - Dolby',     200, 'Dolby Atmos, 2D','{"rows": 14, "cols": 15}'),
+   (2, 'Screen 2 - Standard',  160, '2D, 3D',         '{"rows": 11, "cols": 15}'),
+
+   -- ── Cinepolis Orion Mall, Bangalore (theatre_id = 3) ─────────────
+   (3, 'Screen 1 - Standard',  180, '2D, 3D',         '{"rows": 12, "cols": 15}'),
+   (3, 'Screen 2 - Recliner',   80, '2D, 3D',         '{"rows":  8, "cols": 10}'),
+
+   -- ── PVR Forum Mall, Bangalore (theatre_id = 4) ───────────────────
+   (4, 'Screen 1 - IMAX',      230, 'IMAX, 3D',       '{"rows": 15, "cols": 16}'),
+   (4, 'Screen 2 - Standard',  160, '2D, 3D',         '{"rows": 11, "cols": 15}'),
+
+   -- ── PVR Juhu, Mumbai (theatre_id = 5) ────────────────────────────
+   (5, 'Screen 1 - IMAX',      260, 'IMAX, 3D',       '{"rows": 16, "cols": 17}'),
+   (5, 'Screen 2 - Recliner',   90, '2D, 3D',         '{"rows":  8, "cols": 12}'),
+   (5, 'Screen 3 - Standard',  170, '2D, 3D',         '{"rows": 11, "cols": 16}'),
+
+   -- ── INOX R-City Mall, Mumbai (theatre_id = 6) ────────────────────
+   (6, 'Screen 1 - 4DX',       110, '4DX, 3D',        '{"rows": 10, "cols": 11}'),
+   (6, 'Screen 2 - Standard',  150, '2D, 3D',         '{"rows": 11, "cols": 14}'),
+
+   -- ── Cinepolis Andheri, Mumbai (theatre_id = 7) ───────────────────
+   (7, 'Screen 1 - Dolby',     190, 'Dolby Atmos, 2D','{"rows": 13, "cols": 15}'),
+   (7, 'Screen 2 - Standard',  150, '2D, 3D',         '{"rows": 11, "cols": 14}'),
+
+   -- ── PVR Select Citywalk, Delhi (theatre_id = 9) ──────────────────
+   (9, 'Screen 1 - IMAX',      270, 'IMAX, 3D',       '{"rows": 16, "cols": 17}'),
+   (9, 'Screen 2 - 4DX',       100, '4DX, 3D',        '{"rows":  9, "cols": 12}'),
+   (9, 'Screen 3 - Standard',  180, '2D, 3D',         '{"rows": 12, "cols": 15}'),
+
+   -- ── Sathyam Cinemas, Chennai (theatre_id = 15) ───────────────────
+   (15,'Screen 1 - IMAX',      300, 'IMAX, 3D',       '{"rows": 17, "cols": 18}'),
+   (15,'Screen 2 - Dolby',     200, 'Dolby Atmos, 2D','{"rows": 13, "cols": 16}'),
+   (15,'Screen 3 - Standard',  160, '2D, 3D',         '{"rows": 11, "cols": 15}'),
+
+   -- ── Prasads Multiplex, Hyderabad (theatre_id = 20) ───────────────
+   (20,'Screen 1 - IMAX',      460, 'IMAX, 3D',       '{"rows": 23, "cols": 20}'),
+   (20,'Screen 2 - Standard',  200, '2D, 3D',         '{"rows": 13, "cols": 16}'),
+   (20,'Screen 3 - Standard',  180, '2D, 3D',         '{"rows": 12, "cols": 15}');
+
+
+   -----------------------------
+
+   -- ============================================================
+   INSERT INTO shows (movie_id, theatre_id, screen_id, city_id, show_date, show_time, language, format, base_price, status)
+   VALUES
+
+   -- ════════════════════════════════════════════════════════════
+   -- BANGALORE (city_id = 1)
+   -- ════════════════════════════════════════════════════════════
+
+   -- PVR Phoenix → Screen 1 IMAX (theatre=1, screen=1)
+   ('movie_kalki_2898', 1, 1, 1, '2026-03-24', '09:00', 'Telugu', 'IMAX', 550.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 1, 1, '2026-03-24', '14:00', 'Hindi',  'IMAX', 550.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 1, 1, '2026-03-24', '19:00', 'Tamil',  'IMAX', 550.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 1, 1, '2026-03-25', '09:00', 'Telugu', 'IMAX', 550.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 1, 1, '2026-03-25', '14:00', 'Hindi',  'IMAX', 550.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 1, 1, '2026-03-25', '19:00', 'Tamil',  'IMAX', 550.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 1, 1, '2026-03-26', '11:30', 'Hindi',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 1, 1, '2026-03-26', '16:30', 'Hindi',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 1, 1, '2026-03-27', '11:30', 'Hindi',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 1, 1, '2026-03-27', '16:30', 'Hindi',  'IMAX', 500.00, 'SCHEDULED'),
+
+   -- PVR Phoenix → Screen 2 4DX (theatre=1, screen=2)
+   ('movie_kalki_2898', 1, 2, 1, '2026-03-24', '10:00', 'Telugu', '4DX',  650.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 2, 1, '2026-03-24', '15:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 2, 1, '2026-03-24', '20:00', 'Tamil',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 2, 1, '2026-03-28', '10:00', 'Telugu', '4DX',  650.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 2, 1, '2026-03-28', '15:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 1, 2, 1, '2026-03-28', '20:00', 'Tamil',  '4DX',  650.00, 'SCHEDULED'),
+
+   -- PVR Phoenix → Screen 3 Standard (theatre=1, screen=3)
+   ('movie_stree2',     1, 3, 1, '2026-03-29', '09:30', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-29', '13:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-29', '17:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-29', '21:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-30', '09:30', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-30', '13:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-30', '17:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     1, 3, 1, '2026-03-30', '21:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+
+   -- INOX Garuda → Screen 1 Dolby (theatre=2, screen=4)
+   ('movie_kalki_2898', 2, 4, 1, '2026-03-24', '10:30', 'Telugu', '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 2, 4, 1, '2026-03-24', '15:30', 'Hindi',  '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 2, 4, 1, '2026-03-24', '20:30', 'Tamil',  '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 2, 4, 1, '2026-03-31', '10:30', 'Telugu', '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 2, 4, 1, '2026-03-31', '15:30', 'Hindi',  '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 2, 4, 1, '2026-03-31', '20:30', 'Tamil',  '2D',   300.00, 'SCHEDULED'),
+
+   -- INOX Garuda → Screen 2 Standard (theatre=2, screen=5)
+   ('movie_stree2',     2, 5, 1, '2026-04-01', '09:00', 'Hindi',  '2D',   220.00, 'SCHEDULED'),
+   ('movie_stree2',     2, 5, 1, '2026-04-01', '13:30', 'Hindi',  '2D',   220.00, 'SCHEDULED'),
+   ('movie_stree2',     2, 5, 1, '2026-04-01', '18:00', 'Hindi',  '2D',   220.00, 'SCHEDULED'),
+   ('movie_stree2',     2, 5, 1, '2026-04-02', '09:00', 'Hindi',  '2D',   220.00, 'SCHEDULED'),
+   ('movie_stree2',     2, 5, 1, '2026-04-02', '13:30', 'Hindi',  '2D',   220.00, 'SCHEDULED'),
+   ('movie_stree2',     2, 5, 1, '2026-04-02', '18:00', 'Hindi',  '2D',   220.00, 'SCHEDULED'),
+
+   -- Cinepolis Orion → Screen 1 Standard (theatre=3, screen=6)
+   ('movie_kalki_2898', 3, 6, 1, '2026-04-03', '10:00', 'Telugu', '3D',   350.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 3, 6, 1, '2026-04-03', '14:30', 'Hindi',  '3D',   350.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 3, 6, 1, '2026-04-03', '19:30', 'Tamil',  '3D',   350.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 3, 6, 1, '2026-04-04', '10:00', 'Telugu', '3D',   350.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 3, 6, 1, '2026-04-04', '14:30', 'Hindi',  '3D',   350.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 3, 6, 1, '2026-04-04', '19:30', 'Tamil',  '3D',   350.00, 'SCHEDULED'),
+
+   -- Cinepolis Orion → Screen 2 Recliner (theatre=3, screen=7)
+   ('movie_stree2',     3, 7, 1, '2026-04-05', '11:00', 'Hindi',  '2D',   450.00, 'SCHEDULED'),
+   ('movie_stree2',     3, 7, 1, '2026-04-05', '16:00', 'Hindi',  '2D',   450.00, 'SCHEDULED'),
+   ('movie_stree2',     3, 7, 1, '2026-04-05', '21:00', 'Hindi',  '2D',   450.00, 'SCHEDULED'),
+   ('movie_stree2',     3, 7, 1, '2026-04-06', '11:00', 'Hindi',  '2D',   450.00, 'SCHEDULED'),
+   ('movie_stree2',     3, 7, 1, '2026-04-06', '16:00', 'Hindi',  '2D',   450.00, 'SCHEDULED'),
+   ('movie_stree2',     3, 7, 1, '2026-04-06', '21:00', 'Hindi',  '2D',   450.00, 'SCHEDULED'),
+
+   -- ════════════════════════════════════════════════════════════
+   -- MUMBAI (city_id = 2)
+   -- ════════════════════════════════════════════════════════════
+
+   -- PVR Juhu → Screen 1 IMAX (theatre=5, screen=10)
+   ('movie_kalki_2898', 5, 10, 2, '2026-03-24', '09:00', 'Hindi',  'IMAX', 600.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 10, 2, '2026-03-24', '14:00', 'Telugu', 'IMAX', 600.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 10, 2, '2026-03-24', '19:00', 'Hindi',  'IMAX', 600.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 10, 2, '2026-03-26', '09:00', 'Hindi',  'IMAX', 600.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 10, 2, '2026-03-26', '14:00', 'Telugu', 'IMAX', 600.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 10, 2, '2026-03-26', '19:00', 'Hindi',  'IMAX', 600.00, 'SCHEDULED'),
+
+   -- PVR Juhu → Screen 2 Recliner (theatre=5, screen=11)
+   ('movie_stree2',     5, 11, 2, '2026-03-27', '11:00', 'Hindi',  '2D',   500.00, 'SCHEDULED'),
+   ('movie_stree2',     5, 11, 2, '2026-03-27', '16:30', 'Hindi',  '2D',   500.00, 'SCHEDULED'),
+   ('movie_stree2',     5, 11, 2, '2026-03-27', '21:00', 'Hindi',  '2D',   500.00, 'SCHEDULED'),
+   ('movie_stree2',     5, 11, 2, '2026-03-29', '11:00', 'Hindi',  '2D',   500.00, 'SCHEDULED'),
+   ('movie_stree2',     5, 11, 2, '2026-03-29', '16:30', 'Hindi',  '2D',   500.00, 'SCHEDULED'),
+   ('movie_stree2',     5, 11, 2, '2026-03-29', '21:00', 'Hindi',  '2D',   500.00, 'SCHEDULED'),
+
+   -- PVR Juhu → Screen 3 Standard (theatre=5, screen=12)
+   ('movie_kalki_2898', 5, 12, 2, '2026-03-30', '10:30', 'Tamil',  '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 12, 2, '2026-03-30', '15:30', 'Telugu', '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 12, 2, '2026-03-30', '20:30', 'Hindi',  '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 12, 2, '2026-04-01', '10:30', 'Tamil',  '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 12, 2, '2026-04-01', '15:30', 'Telugu', '2D',   300.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 5, 12, 2, '2026-04-01', '20:30', 'Hindi',  '2D',   300.00, 'SCHEDULED'),
+
+   -- INOX R-City → Screen 1 4DX (theatre=6, screen=13)
+   ('movie_kalki_2898', 6, 13, 2, '2026-03-25', '10:00', 'Hindi',  '4DX',  700.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 6, 13, 2, '2026-03-25', '15:00', 'Telugu', '4DX',  700.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 6, 13, 2, '2026-03-25', '20:00', 'Tamil',  '4DX',  700.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 6, 13, 2, '2026-04-02', '10:00', 'Hindi',  '4DX',  700.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 6, 13, 2, '2026-04-02', '15:00', 'Telugu', '4DX',  700.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 6, 13, 2, '2026-04-02', '20:00', 'Tamil',  '4DX',  700.00, 'SCHEDULED'),
+
+   -- INOX R-City → Screen 2 Standard (theatre=6, screen=14)
+   ('movie_stree2',     6, 14, 2, '2026-04-03', '09:30', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     6, 14, 2, '2026-04-03', '14:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     6, 14, 2, '2026-04-03', '18:30', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     6, 14, 2, '2026-04-05', '09:30', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     6, 14, 2, '2026-04-05', '14:00', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+   ('movie_stree2',     6, 14, 2, '2026-04-05', '18:30', 'Hindi',  '2D',   250.00, 'SCHEDULED'),
+
+   -- ════════════════════════════════════════════════════════════
+   -- DELHI (city_id = 3)
+   -- ════════════════════════════════════════════════════════════
+
+   -- PVR Select Citywalk → Screen 1 IMAX (theatre=9, screen=17)
+   ('movie_kalki_2898', 9, 17, 3, '2026-03-24', '09:30', 'Hindi',  'IMAX', 575.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 17, 3, '2026-03-24', '14:30', 'Telugu', 'IMAX', 575.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 17, 3, '2026-03-24', '19:30', 'Hindi',  'IMAX', 575.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 17, 3, '2026-03-28', '09:30', 'Hindi',  'IMAX', 575.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 17, 3, '2026-03-28', '14:30', 'Telugu', 'IMAX', 575.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 17, 3, '2026-03-28', '19:30', 'Hindi',  'IMAX', 575.00, 'SCHEDULED'),
+
+   -- PVR Select Citywalk → Screen 2 4DX (theatre=9, screen=18)
+   ('movie_stree2',     9, 18, 3, '2026-03-31', '11:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_stree2',     9, 18, 3, '2026-03-31', '16:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_stree2',     9, 18, 3, '2026-03-31', '21:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_stree2',     9, 18, 3, '2026-04-04', '11:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_stree2',     9, 18, 3, '2026-04-04', '16:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+   ('movie_stree2',     9, 18, 3, '2026-04-04', '21:00', 'Hindi',  '4DX',  650.00, 'SCHEDULED'),
+
+   -- PVR Select Citywalk → Screen 3 Standard (theatre=9, screen=19)
+   ('movie_kalki_2898', 9, 19, 3, '2026-04-06', '10:00', 'Tamil',  '2D',   280.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 19, 3, '2026-04-06', '15:00', 'Telugu', '2D',   280.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 19, 3, '2026-04-06', '20:00', 'Hindi',  '2D',   280.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 19, 3, '2026-04-08', '10:00', 'Tamil',  '2D',   280.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 19, 3, '2026-04-08', '15:00', 'Telugu', '2D',   280.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 9, 19, 3, '2026-04-08', '20:00', 'Hindi',  '2D',   280.00, 'SCHEDULED'),
+
+   -- ════════════════════════════════════════════════════════════
+   -- CHENNAI (city_id = 4)
+   -- ════════════════════════════════════════════════════════════
+
+   -- Sathyam → Screen 1 IMAX (theatre=15, screen=21)
+   ('movie_kalki_2898', 15, 21, 4, '2026-03-25', '09:00', 'Tamil',    'IMAX', 525.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 21, 4, '2026-03-25', '14:00', 'Telugu',   'IMAX', 525.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 21, 4, '2026-03-25', '19:00', 'Tamil',    'IMAX', 525.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 21, 4, '2026-03-29', '09:00', 'Tamil',    'IMAX', 525.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 21, 4, '2026-03-29', '14:00', 'Telugu',   'IMAX', 525.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 21, 4, '2026-03-29', '19:00', 'Tamil',    'IMAX', 525.00, 'SCHEDULED'),
+
+   -- Sathyam → Screen 2 Dolby (theatre=15, screen=22)
+   ('movie_stree2',     15, 22, 4, '2026-04-01', '10:30', 'Hindi',    '2D',   280.00, 'SCHEDULED'),
+   ('movie_stree2',     15, 22, 4, '2026-04-01', '15:30', 'Hindi',    '2D',   280.00, 'SCHEDULED'),
+   ('movie_stree2',     15, 22, 4, '2026-04-01', '20:30', 'Tamil',    '2D',   280.00, 'SCHEDULED'),
+   ('movie_stree2',     15, 22, 4, '2026-04-07', '10:30', 'Hindi',    '2D',   280.00, 'SCHEDULED'),
+   ('movie_stree2',     15, 22, 4, '2026-04-07', '15:30', 'Hindi',    '2D',   280.00, 'SCHEDULED'),
+   ('movie_stree2',     15, 22, 4, '2026-04-07', '20:30', 'Tamil',    '2D',   280.00, 'SCHEDULED'),
+
+   -- Sathyam → Screen 3 Standard (theatre=15, screen=23)
+   ('movie_kalki_2898', 15, 23, 4, '2026-04-09', '11:00', 'Malayalam','2D',   250.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 23, 4, '2026-04-09', '16:00', 'Tamil',    '2D',   250.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 23, 4, '2026-04-09', '21:00', 'Hindi',    '2D',   250.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 23, 4, '2026-04-10', '11:00', 'Malayalam','2D',   250.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 23, 4, '2026-04-10', '16:00', 'Tamil',    '2D',   250.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 15, 23, 4, '2026-04-10', '21:00', 'Hindi',    '2D',   250.00, 'SCHEDULED'),
+
+
+
+
+   INSERT INTO offers (
+       title, description, offer_type, discount_type, discount_value,
+       max_discount, min_booking_amount, city_id, theatre_id,
+       applicable_on, criteria, stackable, max_uses,
+       valid_from, valid_to, status
+   )
+   VALUES
+
+   -- ── 1. PLATFORM WIDE — 10% off on all bookings ───────────────────
+   (
+       'Third Ticket Offer',
+       '50% discount on the third ticket in a single booking',
+       'PLATFORM_WIDE',
+       'PERCENTAGE',   50.00,
+       300.00,         -- max discount ₹100
+       500.00,         -- min booking ₹200
+       NULL,           -- all cities
+       NULL,           -- all theatres
+       'ALL',
+       '{"user_type": "ALL"}',   -- only new users
+       FALSE,
+       NULL,           -- unlimited uses
+       '2026-03-24 00:00:00',
+       '2026-04-10 23:59:59',
+       'ACTIVE'
+   ),
+
+   -- ── 2. PLATFORM WIDE — Flat ₹50 off on weekends ──────────────────
+   (
+       'WEEKEND50',
+       'Flat ₹50 off on weekend shows',
+       'PLATFORM_WIDE',
+       'FLAT',         50.00,
+       NULL,           -- no cap on flat discount
+       300.00,
+       NULL,
+       NULL,
+       'WEEKEND',
+       '{"days": ["SATURDAY", "SUNDAY"]}',
+       FALSE,
+       5000,           -- max 5000 uses
+       '2026-03-24 00:00:00',
+       '2026-04-10 23:59:59',
+       'ACTIVE'
+   ),
+
+   -- ── 3. CITY WIDE — Bangalore 20% off afternoon shows ─────────────
+   (
+       'Afternoon Delight',
+       '20% discount for afternoon shows between 12:00 PM and 4:00 PM',
+       'CITY_WIDE',
+       'PERCENTAGE',   20.00,
+       500.00,
+       1000.00,
+       1,              -- city_id = 1 (Bangalore)
+       NULL,           -- all theatres in Bangalore
+       'AFTERNOON',
+       '{"show_time_from": "12:00", "show_time_to": "16:00"}',
+       FALSE,
+       NULL,
+       '2026-03-24 00:00:00',
+       '2026-04-10 23:59:59',
+       'ACTIVE'
+   )
+
+   -- ════════════════════════════════════════════════════════════
+   -- HYDERABAD (city_id = 5)
+   -- ════════════════════════════════════════════════════════════
+
+   -- Prasads → Screen 1 IMAX (theatre=20, screen=24)
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-24', '09:00', 'Telugu',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-24', '13:00', 'Hindi',   'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-24', '17:00', 'Telugu',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-24', '21:00', 'Tamil',   'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-27', '09:00', 'Telugu',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-27', '13:00', 'Hindi',   'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-27', '17:00', 'Telugu',  'IMAX', 500.00, 'SCHEDULED'),
+   ('movie_kalki_2898', 20, 24, 5, '2026-03-27', '21:00', 'Tamil',   'IMAX', 500.00, 'SCHEDULED'),
+
+   -- Prasads → Screen 2 Standard (theatre=20, screen=25)
+   ('movie_stree2',     20, 25, 5, '2026-04-04', '10:00', 'Hindi',   '2D',   230.00, 'SCHEDULED'),
+   ('movie_stree2',     20, 25, 5, '2026-04-04', '14:30', 'Hindi',   '2D',   230.00, 'SCHEDULED'),
+   ('movie_stree2',     20, 25, 5, '2026-04-04', '19:30', 'Telugu',  '2D',   230.00, 'SCHEDULED'),
+   ('movie_stree2',     20, 25, 5, '2026-04-09', '10:00', 'Hindi',   '2D',   230.00, 'SCHEDULED'),
+   ('movie_stree2',     20, 25, 5, '2026-04-09', '14:30', 'Hindi',   '2D',   230.00, 'SCHEDULED'),
+   ('movie_stree2',     20, 25, 5, '2026-04-09', '19:30', 'Telugu',  '2D',   230.00, 'SCHEDULED');
+
+
+
+   -- ─────────────────────────────────────────────────────────────────
+   -- Helper: generate seats for show_id=1
+   -- PVR Phoenix IMAX Screen (15 rows A-O, 18 cols)
+   -- Section: A-B = RECLINER, C-G = PREMIUM, H-O = REGULAR
+   -- ─────────────────────────────────────────────────────────────────
+
+   INSERT INTO seat_inventory (show_id, seat_id, category, price, status)
+   VALUES
+
+   -- ── RECLINER (rows A-B, cols 1-10) price = base * 2.5 = 1375 ──
+   (1, 'A1',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A2',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A3',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A4',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A5',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A6',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A7',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A8',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A9',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'A10', 'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B1',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B2',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B3',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B4',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B5',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B6',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B7',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B8',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B9',  'RECLINER', 1375.00, 'AVAILABLE'),
+   (1, 'B10', 'RECLINER', 1375.00, 'AVAILABLE'),
+
+   -- ── PREMIUM (rows C-G, cols 1-18) price = base * 1.5 = 825 ──
+   (1, 'C1',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C2',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C3',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C4',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C5',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C6',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C7',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C8',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C9',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C10', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C11', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C12', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C13', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C14', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C15', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C16', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C17', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'C18', 'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D1',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D2',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D3',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D4',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D5',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D6',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D7',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D8',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D9',  'PREMIUM',   825.00, 'AVAILABLE'),
+   (1, 'D10', 'PREMIUM',   825.00, 'AVAILABLE'),
+
+   -- ── REGULAR (rows H-O, cols 1-18) price = base * 1.0 = 550 ──
+   (1, 'H1',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H2',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H3',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H4',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H5',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H6',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H7',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H8',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H9',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H10', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H11', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H12', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H13', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H14', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H15', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H16', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H17', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'H18', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I1',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I2',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I3',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I4',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I5',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I6',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I7',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I8',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I9',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'I10', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J1',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J2',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J3',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J4',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J5',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J6',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J7',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J8',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J9',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'J10', 'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K1',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K2',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K3',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K4',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K5',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K6',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K7',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K8',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K9',  'REGULAR',   550.00, 'AVAILABLE'),
+   (1, 'K10', 'REGULAR',   550.00, 'AVAILABLE');
